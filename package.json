@@ -30,7 +30,7 @@
     "vaul": "^1.1.2"
   },
   "devDependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
     "@fontsource/ibm-plex-mono": "^6.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
